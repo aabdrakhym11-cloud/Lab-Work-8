@@ -1,0 +1,31 @@
+{
+    "hello": "Привет",
+    "fullName": "Фио",
+    "whatDoPeopleCallYou": "Как зовут",
+    "phoneNumber": "Ном Телефона" ,
+    "phoeFormat": "Формат телефона" ,
+    "emailAddress": "эл почта" ,
+    "enterYourMail": "Напишите эл почту",
+    "selectCountry": "Выберите страну",
+    "password": "Пароль",
+    "confirmPassword": "Подтвердите пароль",
+    "submitForm": "Отправить форму" ,
+    "regForm": "Форма реги",
+    "nameIsRequired": "Нужен Фио" ,
+    "whereWeCanreachYou": "Где вас найти",
+    "phoneIsReq": "Нужен номер",
+    "enterValidPhoneNumber": "Напишите правильный номер",
+    "emailIsReq": "Нужна эл почта",
+    "enterValidMail": "Напишите корректную эл почту" ,
+    "pleaseSelectACountry": "Плиз выберите страну",
+    "enterThePassword": "Нужен пароль",
+    "passwordmustbe6symb": "Минимум 6 символов",
+    "confirmThePassword": "Пароль должен совпадать",
+    "passworddonotmatch": "Парольне совпадает" ,
+    "kazakhstan": "Казахстан",
+    "germany": "Германия",
+    "usa": "США",
+    "france": "Франция"
+    
+    
+}

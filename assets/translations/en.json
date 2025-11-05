@@ -1,0 +1,31 @@
+{
+    "hello": "Hello",
+    "fullName": "Full Name",
+    "whatDoPeopleCallYou": "What do ppl call u",
+    "phoneNumber": "Phone num" ,
+    "phoeFormat": "Phone format" ,
+    "emailAddress": "E-mail address" ,
+    "enterYourMail": "Enter ur email",
+    "selectCountry": "Select Country",
+    "password": "Password",
+    "confirmPassword": "Confirm password",
+    "submitForm": "Submit form" ,
+    "regForm": "Reg form",
+    "nameIsRequired": "Name is Required" ,
+    "whereWeCanreachYou": "Where we can find u",
+    "phoneIsReq": "Num is req",
+    "enterValidPhoneNumber": "enter valid phone",
+    "emailIsReq": "email is req",
+    "enterValidMail": "enter valid email" ,
+    "pleaseSelectACountry": "select country",
+    "enterThePassword": "enter password",
+    "passwordmustbe6symb": "Password must contain 6 symbols",
+    "confirmThePassword": "Confirm the Password",
+    "passworddonotmatch": "Password do not Match" ,
+    "kazakhstan": "Kazakhstan",
+    "germany": "Germany",
+    "usa": "USA",
+    "france": "France"
+    
+    
+}

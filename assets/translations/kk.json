@@ -1,0 +1,32 @@
+{
+    "hello": "Салем",
+    "fullName": "Толык аты-жоны",
+    "whatDoPeopleCallYou": "Сизди адамдар калай атайды",
+    "phoneNumber": "Телефон номеры" ,
+    "phoeFormat": "Телефон форматы" ,
+    "emailAddress": "Электрондык почта" ,
+    "enterYourMail": "Электронды почтаны жазыныз",
+    "selectCountry": "Елди танданыз",
+    "password": "Купиясоз",
+    "confirmPassword": "Купиясозды тексеру",
+    "submitForm": "Форманы жиберу",
+    "regForm": "Тиркеу формасы",
+    "nameIsRequired": "Ат жазу керек" ,
+    "whereWeCanreachYou": "Сизди кайдан тапсак болады",
+    "phoneIsReq": "номер керек",
+    "enterValidPhoneNumber": "дурыс номер жазыныз",
+    "emailIsReq": "эл. почта керек",
+    "enterValidMail": "дурыс эл.почта жазыныз" ,
+    "pleaseSelectACountry": "отинемиз елди танданыз",
+    "enterThePassword": "Купиясоз жазыныз",
+    "passwordmustbe6symb": "Купиясоз 6 символдан кем болмауы керек",
+    "confirmThePassword": "Купиясозди сайкестендириниз",
+    "passworddonotmatch": "Купиясоздер сайкес емес" ,
+    "kazakhstan": "Казахстан",
+    "germany": "Германия",
+    "usa": "АКШ",
+    "france": "Франция"
+
+    
+    
+}
